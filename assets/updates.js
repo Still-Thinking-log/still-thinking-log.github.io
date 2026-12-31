@@ -9,6 +9,7 @@ const updates = [
   ['exchange','2026-04-26','웹 · 기능 추가','환율 전략 시뮬레이션과 차트','전략별 과거 성과를 비교하는 대시보드와 장중 환율 차트를 추가했습니다.',''],
   ['exchange','2026-04-25','시작','FX Signal Lab의 시작','달러·엔화 환율을 확인하고 매수·매도 신호를 살펴보는 프로젝트를 시작했습니다.',''],
   // blog-history:start
+  ["youtube", "2026-12-31", "블로그 · 최초 작성", "AI를 쓰라면서, 왜 AI가 일하는 건 막을까?", "기차표 예매부터 출장비 정산, ChatGPT 대화 기록까지. AI에게 일을 맡기려면 무엇이 달라져야 할까요?", "blog/who-owns-my-ai-conversations/index.html"],
   ["youtube", "2026-09-02", "블로그 · 최초 작성", "AI스럽지 않은 글쓰기", "번역투, 균등한 분량, 추상적인 표현을 사례로 살펴봅니다.", "blog/ai-tone-writing/index.html"],
   ["youtube", "2026-10-09", "블로그 · 최초 작성", "AI 활용, 어디까지 배워야 할까요?", "파일·Git·에이전트의 기초부터 첫 프로젝트까지.", "blog/ai-use-learning-path/index.html"],
   ["youtube", "2017-06-09", "블로그 · 최초 작성", "한국어 속 영어 읽기", "조사를 자동으로 고르기 위해 살펴본 영어 끝소리 규칙.", "blog/korean-english-reading-rules/index.html"],

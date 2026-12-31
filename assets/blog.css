@@ -18,3 +18,14 @@
   .article-toc>ol{max-height:45vh}
   .article-header h1{font-size:27px}
 }
+
+.ai-requests :is(th,td):nth-child(-n+3){white-space:nowrap}
+@media(max-width:720px){
+  .prose .ai-requests{display:block;min-width:0}
+  .ai-requests thead,.ai-requests tbody{display:block}
+  .ai-requests tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:1px solid var(--line)}
+  .ai-requests tbody tr:last-child{border:0}
+  .prose .ai-requests :is(th,td){border:0;padding:10px 8px 4px;text-align:center}
+  .prose .ai-requests :is(th,td):last-child{grid-column:1/-1;text-align:left;white-space:normal;word-break:keep-all;padding:6px 12px 13px}
+  .ai-requests td:nth-child(-n+3){font-weight:600}
+}
