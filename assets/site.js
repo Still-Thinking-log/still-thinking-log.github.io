@@ -1,8 +1,3 @@
-const toc = document.querySelector('.article-toc');
-toc?.addEventListener('click', event => {
-  if (event.target.closest('a[href^="#"]')) toc.open = false;
-});
-
 // Show the scroll affordance only when a table is wider than its container.
 document.querySelectorAll('.table-scroll').forEach((container, index) => {
   const hint = document.createElement('p');
