@@ -1,58 +1,87 @@
 <!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI를 쓰라면서, 왜 AI가 일하는 건 막을까? · Still Thinking.log</title><meta name="description" content="ChatGPT 웹에서 하던 일을 Codex에서 이어 가려는데, 로그인한 뒤에도 백그라운드에서는 대화 목록을 가져올 수 없었습니다."><link rel="icon" href="../../assets/logo.png"><link rel="stylesheet" href="../../assets/site.css"><link rel="stylesheet" href="../../assets/blog.css?v=20261231-static"></head>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI를 쓰라면서, 왜 AI가 일하는 건 막을까? · Still Thinking.log</title><meta name="description" content="ChatGPT 웹에서 하던 일을 Codex에서 이어 가려는데, 로그인한 뒤에도 백그라운드에서는 대화 목록을 가져올 수 없었습니다."><link rel="icon" href="../../assets/logo.png"><link rel="stylesheet" href="../../assets/blog.css?v=20270101"></head>
 <body class="article-page"><a class="skip" href="#main">본문으로 건너뛰기</a><div class="page blog-page">
+<header class="mast">
+<a class="brand" href="../../index.html#projects"><img src="../../assets/logo.png" width="32" height="32" alt="">Still Thinking<em>.log</em></a>
 <nav class="site-nav" aria-label="사이트 탐색"><a href="../../index.html#projects">프로젝트</a><a href="../../index.html#blog" aria-current="page">블로그</a><a href="../../index.html#history/all">History</a></nav>
-<main id="main" tabindex="-1"><a class="back-link" href="../../index.html#blog">← 블로그 목록</a><article class="blog-article"><header class="article-header"><p class="eyebrow">BLOG · AI 활용</p><h1>AI를 쓰라면서, 왜 AI가 일하는 건 막을까?</h1><div class="article-dates">최초 작성일 <time datetime="2026-12-31">2026.12.31</time></div></header><nav class="article-toc" id="article-toc" aria-label="목차"><strong>목차</strong><ol><li><a href="#ai-2">내가 AI와 나눈 대화는 누구의 것인가?</a></li><li><a href="#ai">‘모두의 AI’에 제 비서도 끼워 주나요?</a></li><li><a href="#section">기차표는 AI가 샀습니다. 정산은요?</a></li><li><a href="#requests">다시 오늘 이야기로 돌아와서</a></li></ol></nav><div class="prose"><p id="ai-1">오늘 ChatGPT 웹에서 하던 일을 Codex에서 이어 가려고 했습니다. Codex가 쓰는 작업용 브라우저에서는 ChatGPT에 로그인한 적이 없어 창을 띄우고 직접 로그인했습니다.</p>
-<p>‘이제부터는 백그라운드에서 대화 목록을 가져올 수 있겠지’ 싶었는데, 창을 띄우지 않으니 보안 검사에 막혔습니다.</p>
-<p>창을 다시 띄우자 로그인할 필요도 없이 최근 대화 열 건이 그대로 보였습니다.</p>
-<p>그럼 앞으로도 Codex가 대화 목록을 확인할 때마다 제가 작업하는 화면에 크롬 창이 떠야 한다는 얘기인가요?</p>
-<p>결론부터 말씀드리면, 그렇습니다. 적어도 제가 시도한 방법으로는 그랬습니다.</p>
+</header>
+<main id="main" tabindex="-1"><a class="back-link" href="../../index.html#blog">← 블로그 목록</a><article class="blog-article">
+<div class="opening">
+<header class="heading"><div class="category"><span>BLOG · AI 활용</span><div class="article-dates">최초 작성일 <time datetime="2026-12-31">2026.12.31</time></div></div>
+<h1>AI를 쓰라면서, <span>왜 AI가 일하는 건 막을까?</span></h1>
+</header>
 <figure class="article-figure">
   <a href="../../assets/ai-human-usb.webp" target="_blank" rel="noopener noreferrer" aria-label="AI 사이에서 대화 기록을 오리는 직장인 삽화 크게 보기 (새 탭)">
     <img class="essay-art" src="../../assets/ai-human-usb.webp" width="2172" height="724" alt="‘AI AUTOMATION’ 문구 아래 AI들을 잇는 통신선에 자물쇠가 걸려 있습니다. 지친 직장인이 ChatGPT에서 출력한 대화 기록을 각 AI의 투입구에 맞춰 원·삼각형·별 모양으로 오립니다.">
   </a>
 </figure>
-<h2 id="ai-2">내가 AI와 나눈 대화는 누구의 것인가?</h2>
+<nav class="article-toc" id="article-toc" aria-label="목차"><strong>목차</strong><ol><li><a href="#ai-2">내가 AI와 나눈 대화는 누구의 것인가?</a></li><li><a href="#ai">‘모두의 AI’에 제 비서도 끼워 주나요?</a></li><li><a href="#section">기차표는 AI가 샀습니다. 정산은요?</a></li><li><a href="#requests">다시 오늘 이야기로 돌아와서</a></li></ol></nav>
+<div class="copy intro"><p id="ai-1">오늘 ChatGPT 웹에서 하던 일을 Codex에서 이어 가려고 했습니다. Codex가 쓰는 작업용 브라우저에서는 ChatGPT에 로그인한 적이 없어 창을 띄우고 직접 로그인했습니다.</p>
+<p>‘이제부터는 백그라운드에서 대화 목록을 가져올 수 있겠지’ 싶었는데, 창을 띄우지 않으니 보안 검사에 막혔습니다.</p>
+<p>창을 다시 띄우자 로그인할 필요도 없이 최근 대화 열 건이 그대로 보였습니다.</p>
+<p>그럼 앞으로도 Codex가 대화 목록을 확인할 때마다 제가 작업하는 화면에 크롬 창이 떠야 한다는 얘기인가요?</p>
+<p>결론부터 말씀드리면, 그렇습니다. 적어도 제가 시도한 방법으로는 그랬습니다.</p></div>
+</div>
+<section class="chapter" aria-labelledby="ai-2">
+<h2 id="ai-2"><span class="ordinal" aria-hidden="true">01</span><span>내가 AI와 나눈 대화는 누구의 것인가?</span></h2>
+<aside class="margin" aria-hidden="true"><svg viewBox="0 0 60 54" width="56" height="50" stroke="currentColor" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"><rect x="4" y="7" width="34" height="22" rx="6"/><path d="M11 14h19M11 21h11M13 29l-5 7v-8M27 35v6h18l7 6v-6h4V21H44"/><circle cx="41" cy="32" r="2" class="spot"/></svg><p>ChatGPT에서 대화 하나를 골라 ‘Codex에서 계속하기’를 누르면 좋겠습니다.</p></aside>
+<div class="copy">
 <p>ChatGPT에 구글 드라이브를 연결하면 제 문서도 찾아서 읽어 줍니다. 그런데 같은 회사에서 만든 두 AI 사이에서 제가 하던 일을 이어 가려니 크롬 창을 띄우느냐 마느냐로 씨름하고 있습니다.</p>
 <p><a href="https://openai.com/ko-KR/policies/terms-of-use/">OpenAI 이용약관</a>에 따르면 관련 법률이 허용하는 범위에서 제가 입력한 내용과 AI가 내놓은 답은 제 것입니다. 같은 약관은 프로그램으로 데이터나 답변을 자동 추출하는 행위도 금지하고 있습니다.</p>
 <p>대화 기록을 통째로 내려받을 수는 있습니다. 압축 파일을 받기까지 길게는 7일이 걸린답니다.</p>
-<p>하던 일 하나 이어 가는 데 그동안 나눈 대화가 다 필요할까요? ChatGPT에서 대화 하나를 골라 ‘Codex에서 계속하기’를 누르면 좋겠습니다.</p>
-<h2 id="ai">‘모두의 AI’에 제 비서도 끼워 주나요?</h2>
+<p>하던 일 하나 이어 가는 데 그동안 나눈 대화가 다 필요할까요? <span class="emphasis">ChatGPT에서 대화 하나를 골라 ‘Codex에서 계속하기’를 누르면 좋겠습니다.</span></p>
+</div>
+</section>
+<section class="chapter" aria-labelledby="ai">
+<h2 id="ai"><span class="ordinal" aria-hidden="true">02</span><span>‘모두의 AI’에 제 비서도 끼워 주나요?</span></h2>
+<aside class="margin" aria-hidden="true"><svg viewBox="0 0 60 54" width="56" height="50" stroke="currentColor" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"><g transform="rotate(-14 30 27)"><path d="M5 12h50v10a5 5 0 0 0 0 10v10H5V32a5 5 0 0 0 0-10Z"/><path stroke-dasharray="3 4" d="M40 13v28"/><path d="M15 21h16M15 27h12M15 33h8"/><path d="M47 22v10" class="spot"/></g></svg><p>그럼 제가 만든 비서는 누구를 찾아가서 무슨 협약을 맺어야 할까요?</p></aside>
+<div class="copy">
 <p>얼마 전 정부가 선보인 ‘모두의 AI’를 보면서도 비슷한 생각이 들었습니다. AI에게 기차표를 예매해 달라고 할 수도 있고, 주민등록등본을 떼 달라고 할 수도 있답니다.</p>
 <p>저는 Codex로 Agent One이라는 개인 비서를 만들어 쓰고 있습니다. 그럼 제 비서한테도 기차표를 부탁할 수 있을까요?</p>
 <p>가령 부산으로 출장을 간다고 해 봅시다. 제 일정을 아는 비서라면 회의 시간과 장소를 보고 부산역에서 회의실까지 걸리는 시간도 감안해서 기차를 고를 수 있겠지요. 그런데 예매는 다른 AI에게 맡겨야 한다면요? 제 비서가 고른 기차가 몇 시 기차인지 제가 다른 비서에게 전해 줘야 합니다.</p>
 <p>코레일은 ‘모두의 AI’에 참여한 SK텔레콤, KT, 카카오에 승차권 예매 시스템을 연결할 수 있는 공식 통로인 API를 열어 주기로 했습니다. 그보다 한 달쯤 전에는 ‘피클’이라는 AI 비서의 접속을 차단했다는 기사가 났습니다.</p>
 <p>피클은 사람처럼 코레일 웹사이트를 직접 조작했습니다. 코레일도 명절 기차표를 싹쓸이하는 매크로와 제 표 한 장을 사러 온 비서를 구별해야 하니 고민이 되겠지요.</p>
 <p>출시 행사에서 한 기자가 다른 AI 사업자에게도 공공서비스를 개방할 계획이 있느냐고 물었습니다. 과학기술정보통신부는 데이터 주권을 고려해 신중하게 접근하되, 각 기관의 보안과 운영 기준을 충족하면 다른 사업자에게도 개방할 수 있다고 답했습니다.</p>
-<p>그럼 제가 만든 비서는 누구를 찾아가서 무슨 협약을 맺어야 할까요?</p>
+<p><span class="emphasis">그럼 제가 만든 비서는 누구를 찾아가서 무슨 협약을 맺어야 할까요?</span></p>
 <p>이날 정부는 사업자별 지원 규모를 정할 때 이용자 수를 중요하게 보겠다고 했습니다. 이용자 만족도와 공공서비스 연계 실적도 함께 본다고 합니다.</p>
 <p>그런데 이용자 수만 보면 놓치기 쉬운 게 하나 있습니다.</p>
-<h2 id="section">기차표는 AI가 샀습니다. 정산은요?</h2>
+</div>
+</section>
+<section class="chapter" aria-labelledby="section">
+<h2 id="section"><span class="ordinal" aria-hidden="true">03</span><span>기차표는 AI가 샀습니다. 정산은요?</span></h2>
+<aside class="margin" aria-hidden="true"><svg viewBox="0 0 60 54" width="56" height="50" stroke="currentColor" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M10 6l5 4 5-4 5 4 5-4 5 4 5-4 5 4v36l-5-4-5 4-5-4-5 4-5-4-5 4-5-4Z"/><path d="M17 18h20M17 24h11M17 33h8"/><circle cx="44" cy="35" r="11" fill="var(--paper)"/><path d="m39 35 4 4 7-8" class="spot"/></svg><p>바꾸기 전에도 한 명, 바꾸고 나서도 한 명입니다.</p></aside>
+<div class="copy">
 <p>출장을 마치고 회사에 돌아왔다고 해 봅시다. 마침 회사에서도 업무용 AI를 도입하고 직원들에게 적극적으로 써 보라고 합니다.</p>
 <p>직원이 기차표 영수증을 올렸더니 사내 AI가 날짜와 구간, 금액을 읽어 회사 양식에 맞춰 표까지 만들어 줍니다. 정산 신청서에도 입력해 달라고 했더니 그건 안 된답니다. 오래된 경비 처리 시스템에는 사내 AI를 연결할 방법이 없습니다. 화면에 대신 입력해 주는 프로그램은 보안 규정에 걸립니다.</p>
 <p>결국 직원은 모니터 왼쪽에 AI가 만든 표를, 오른쪽에 경비 처리 화면을 띄워 놓고 날짜와 금액을 한 칸씩 옮겨 적습니다.</p>
-<p>이 직원에게 AI 활용 교육을 한 번 더 시키면 정산이 빨라질까요?</p>
+<p><span class="question">이 직원에게 AI 활용 교육을 한 번 더 시키면 정산이 빨라질까요?</span></p>
 <p>직원에게 일하는 방식을 바꾸라고 했으면 회사도 낡은 시스템과 보안 규정을 손봐야지요. 사내 AI에는 정산서를 임시 저장할 권한까지만 주고, 내용을 확인하고 결재를 올리는 일은 직원이 맡으면 어떨까요?</p>
-<p id="section-1">그렇게 바꾸면 직원은 기차표 값을 일일이 옮겨 적을 필요가 없어집니다. 회사가 집계하는 AI 이용자 수는요? 바꾸기 전에도 한 명, 바꾸고 나서도 한 명입니다.</p>
+<p id="section-1">그렇게 바꾸면 직원은 기차표 값을 일일이 옮겨 적을 필요가 없어집니다. 회사가 집계하는 AI 이용자 수는요? <span class="emphasis">바꾸기 전에도 한 명, 바꾸고 나서도 한 명입니다.</span></p>
 <p>부산에 다녀온 직원에게 월말에 회사가 이렇게 묻는다고 해 보지요.</p>
-<blockquote>
+<blockquote id="dialogue"><span class="speaker">회사</span>
 <p>이번 달에 업무용 AI를 몇 번이나 쓰셨습니까?</p>
 </blockquote>
 <p>그 직원도 회사에 하나쯤 물어봤으면 좋겠습니다.</p>
-<blockquote>
+<blockquote><span class="speaker">직원</span>
 <p>제가 다음 달에도 그 기차표 값을 손으로 입력해야 합니까?</p>
 </blockquote>
-<h2 id="requests">다시 오늘 이야기로 돌아와서</h2>
+</div>
+</section>
+<section class="chapter" aria-labelledby="requests">
+<h2 id="requests"><span class="ordinal" aria-hidden="true">04</span><span>다시 오늘 이야기로 돌아와서</span></h2>
+<aside class="margin" aria-hidden="true"><svg viewBox="0 0 60 54" width="56" height="50" stroke="currentColor" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"><rect x="21" y="23" width="21" height="19" rx="3"/><path d="M25 23v-6a6.5 6.5 0 0 1 13 0v6M2 32h19M42 32h16M9 27l5 5-5 5M51 27l-5 5 5 5"/><path d="M31 31v4" class="spot"/></svg><p>저는 이미 둘 다 쓰고 있으니까요.</p></aside>
+<div class="copy">
 <p>저도 아까 그 직원처럼 하면 됩니다. 모니터 왼쪽에 ChatGPT를, 오른쪽에 Codex를 띄워 놓고 제가 직접 대화 내용을 복사해서 붙여 넣으면 되지요.</p>
 <p>오늘은 ChatGPT에서 하던 일을 Codex에서 이어 가려고 비서에게 최근 대화 목록부터 확인해 달라고 했습니다. 브라우저 창을 띄우지 않으니 거기서부터 막혔습니다.</p>
 <p>OpenAI와 Anthropic, Google의 개발자 게시판에도 비슷한 요청이 올라와 있었습니다. 같은 회사에서 만든 두 AI 사이에서 하던 일을 이어 가게 해 달라는 겁니다.</p>
-<div class="table-scroll" role="region" aria-label="대화 기록 연동 요청과 처리 현황" tabindex="0"><table class="ai-requests">
+</div>
+<div id="comparison" class="table-scroll" role="region" aria-label="대화 기록 연동 요청과 처리 현황" tabindex="0"><table class="ai-requests">
 <thead>
 <tr>
 <th scope="col">AI 기업</th>
 <th scope="col">웹 서비스</th>
 <th scope="col">개발용 AI</th>
-<th scope="col">대화 기록 연동 요청과 처리 현황 (2026년 12월 31일 기준)</th>
+<th scope="col">대화 기록 연동 요청과 주요 반응 (2026년 12월 31일 기준)</th>
 </tr>
 </thead>
 <tbody>
@@ -60,22 +89,26 @@
 <td>OpenAI</td>
 <td>ChatGPT</td>
 <td>Codex</td>
-<td><a href="https://github.com/openai/codex/issues/5609">#5609 웹과 VS Code의 Codex 간 대화 기록 동기화</a> — 관련 이슈를 안내했고, 요청은 열린 상태</td>
+<td><a href="https://github.com/openai/codex/issues/5609">#5609 웹과 VS Code의 Codex 간 대화 기록 동기화</a> — 추천 76개. Codex 팀은 <a href="https://github.com/openai/codex/issues/2153#issuecomment-3724841227">관련 글에서 개발 우선순위를 정할 때 추천 수를 참고한다고 답했습니다</a>.</td>
 </tr>
 <tr>
 <td>Anthropic</td>
 <td>Claude</td>
 <td>Claude Code</td>
-<td><a href="https://github.com/anthropics/claude-code/issues/15542">#15542 사용자가 허용한 Claude 대화 기록 검색·열람</a> — 열린 상태로 담당자와 일정 미지정</td>
+<td><a href="https://github.com/anthropics/claude-code/issues/15542">#15542 사용자가 허용한 Claude 대화 기록 검색·열람</a> — Claude에 대화 공유 방법을 물었더니 이 기능을 요청한 글로 안내해 줬다는 <a href="https://github.com/anthropics/claude-code/issues/15542#issuecomment-3741446164">댓글이 가장 많은 추천을 받았습니다(11개)</a>.</td>
 </tr>
 <tr>
 <td>Google</td>
 <td>Gemini</td>
 <td>Gemini CLI</td>
-<td><a href="https://github.com/google-gemini/gemini-cli/issues/22581">#22581 웹·모바일 대화 목록 조회와 검색</a> — 시스템 안정화가 우선이라 당장 구현할 계획은 없다고 답한 뒤 종료</td>
+<td><a href="https://github.com/google-gemini/gemini-cli/issues/22581">#22581 웹·모바일 대화 목록 조회와 검색</a> — 시스템 안정화가 우선이라 당장 구현할 계획은 없다고 답한 뒤 요청을 닫았습니다.</td>
 </tr>
 </tbody>
 </table></div>
+<div class="copy tail">
 <p>Gemini는 로그인 후 브라우저 창을 띄우지 않고 <a href="https://github.com/czaky/gemini-mcp/blob/main/tools/gemini_chats.py#L50-L72">웹 대화의 제목과 링크를 가져오는</a> <a href="https://github.com/czaky/gemini-mcp">비공식 방법</a>이 있기는 합니다. 그런데 구글이 앞으로도 이런 방식으로 대화 기록을 불러오는 걸 허용할까요?</p>
-<p>내일 당장 ChatGPT에 ‘Codex에서 계속하기’ 버튼이 생긴다고 해 봅시다. 제 일은 한결 편해지겠지만, 이용자 수를 세어 보면 달라지는 게 없습니다. 저는 이미 둘 다 쓰고 있으니까요.</p>
-<p><strong>기업도, 정부도, 심지어 AI를 만드는 회사들까지도 이용자 수를 늘리는 데만 신경 쓰느라 정작 우리가 AI를 제대로 활용하는 걸 가로막고 있는 건 아닐까요?</strong></p></div></article><nav class="related-posts" aria-label="다른 글"><h2>다른 글</h2><a href="../ai-tone-writing/index.html">AI스럽지 않은 글쓰기 →</a><a href="../ai-use-learning-path/index.html">AI 활용, 어디까지 배워야 할까요? →</a><a href="../korean-english-reading-rules/index.html">한국어 속 영어 읽기 →</a></nav><a class="back-link" href="../../index.html#blog">← 블로그 목록</a></main><footer>© 2026 Still Thinking.log<a href="#main">맨 위로 ↑</a><span class="creator-credit">Created by Bae Yongju</span></footer></div><script src="../../assets/site.js?v=20261231-static"></script></body></html>
+<p>내일 당장 ChatGPT에 ‘Codex에서 계속하기’ 버튼이 생긴다고 해 봅시다. 제 일은 한결 편해지겠지만, 이용자 수를 세어 보면 달라지는 게 없습니다. <span class="emphasis">저는 이미 둘 다 쓰고 있으니까요.</span></p>
+<p class="ending"><strong>기업도, 정부도, 심지어 AI를 만드는 회사들까지도 이용자 수를 늘리는 데만 신경 쓰느라 정작 우리가 AI를 제대로 활용하는 걸 가로막고 있는 건 아닐까요?</strong></p>
+</div>
+</section>
+</article><nav class="related-posts" aria-label="다른 글"><h2>다른 글</h2><a href="../ai-tone-writing/index.html">AI스럽지 않은 글쓰기 →</a><a href="../ai-use-learning-path/index.html">AI 활용, 어디까지 배워야 할까요? →</a><a href="../korean-english-reading-rules/index.html">한국어 속 영어 읽기 →</a></nav><a class="back-link" href="../../index.html#blog">← 블로그 목록</a></main><footer>© 2026 Still Thinking.log<a href="#main">맨 위로 ↑</a><span class="creator-credit">Created by Bae Yongju</span></footer></div><script src="../../assets/site.js?v=20261231-static"></script></body></html>
