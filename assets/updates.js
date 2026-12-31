@@ -1,5 +1,6 @@
 // 공개 프로젝트의 주요 기능 기록.
 const updates = [
+  ['game','2026-12-31','새 게임','Prism Circuit','용암 위를 뛰어넘고 움직이는 다리를 건너 보세요. 차량 28종과 50여 개의 색다른 코스가 있습니다. 여섯 대의 경쟁차와 순위를 겨루거나 타임 어택으로 자신의 기록에 도전할 수 있습니다.','https://lilarca.vercel.app/prism-circuit'],
   ['game','2026-12-14','새 게임','조선야행','검객, 궁수, 도사 중 하나를 골라 사라진 스승을 찾아 나섭니다. 대숲에서 왕궁까지 일곱 장을 혼자서도, 한 키보드로 둘이서도 즐길 수 있습니다.','https://lilarca.vercel.app/joseon-blade'],
   ['game','2026-12-13','게임 · 업데이트','Maple Glider · 눈꽃 종소리 마을과 사진 모드','눈사람 우체국장의 단서를 따라 다섯 집에 선물을 배달하고 광장의 트리에 별을 달아 보세요. 사진 모드에서는 화면 안내 없이 여행의 한 장면을 저장할 수 있습니다.','https://maple-glider.vercel.app/'],
   ['game','2026-11-22','새 게임','Maple Glider · 달토끼의 단풍 골짜기','달토끼가 망토를 펼쳐 단풍숲과 공중 정원을 탐험하는 3D 어드벤처입니다. 새벽빛 정원에서 편지를 배달하고, 악기 협곡에서는 비행하며 연주하거나 직접 곡을 만들 수 있습니다.','https://maple-glider.vercel.app/'],
@@ -49,28 +50,36 @@ function render(filter){
  const shown=updates.filter(u=>filter==='all'||u[0]===filter);
  for(const [project,date,type,title,body,source] of shown){
   const item=element('li','');const meta=element('div','','update-meta');
-  const projectLink=element('a','','update-project-link');projectLink.href='#'+project;projectLink.setAttribute('aria-label',names[project]+' 프로젝트로 이동');
+  const projectLink=element('a','','update-project-link');projectLink.href=source.startsWith('blog/')?'#blog':'#'+project;projectLink.setAttribute('aria-label',names[project]+' 프로젝트로 이동');
   const icon=document.createElement('img');icon.src=icons[project];icon.alt='';icon.width=36;icon.height=36;projectLink.append(icon);
   const time=element('time',date.replaceAll('-', '.'));time.dateTime=date;
   meta.append(projectLink,time,element('span',names[project]+' · '+type));
   item.append(meta,element('h3',title),element('p',body));
   if(source.startsWith('blog/')){const a=element('a','글 읽기 →');a.href=source;item.append(a);}
-  else if(source.startsWith('https:')){const a=element('a',project==='youtube'?'영상 보기 ↗':project==='game'?'게임 플레이 ↗':'Google Play 보기 ↗');a.href=source;a.target='_blank';a.rel='noopener noreferrer';item.append(a);}
+  else if(source.startsWith('https:')){const a=element('a',project==='youtube'?'영상 보기':project==='game'?'게임 플레이':'Google Play 보기');a.href=source;a.target='_blank';a.setAttribute('aria-description','새 탭에서 열림');a.rel='noopener noreferrer';item.append(a);}
   list.append(item);
  }
  document.querySelectorAll('[data-filter]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===filter)));
 }
 const navigation=[...document.querySelectorAll('.site-nav a')];
 function route(){
- const history=location.hash.startsWith('#history');const requested=location.hash.split('/')[1];const filter=Object.hasOwn(names,requested)?requested:'all';
- document.querySelector('#projects').hidden=history;document.querySelector('#history').hidden=!history;
- const activeSection=history?'#history/all':location.hash==='#blog'?'#blog':'#projects';
- navigation.forEach(link=>{if(link.hash===activeSection)link.setAttribute('aria-current','location');else link.removeAttribute('aria-current');});
- if(history)render(filter);
- if(document.activeElement.closest('[hidden]'))navigation.find(link=>link.hash===activeSection).focus({preventScroll:true});
- const anchor=location.hash.slice(1);
- if(!history && (Object.hasOwn(names,anchor)||anchor==='blog'))requestAnimationFrame(()=>document.getElementById(anchor).scrollIntoView({block:'start'}));
- if(history || anchor==='projects')window.scrollTo({top:0,behavior:'instant'});
+ const [anchor, requested] = location.hash.slice(1).split('/');
+ const history = anchor === 'history';
+ document.querySelector('#project-list').hidden = history;
+ document.querySelector('#history').hidden = !history;
+ const target = history ? '#history/all' : location.hash;
+ const active = navigation.find(link => link.hash === target) || navigation[0];
+ for(const link of navigation){
+  if(link === active) link.setAttribute('aria-current','location');
+  else link.removeAttribute('aria-current');
+ }
+ if(history) render(Object.hasOwn(names,requested) ? requested : 'all');
+ if(document.activeElement.closest('[hidden]')) active.focus({preventScroll:true});
+ if(history || anchor === 'projects') window.scrollTo({top:0,behavior:'instant'});
+ else if(Object.hasOwn(names,anchor) || anchor === 'blog'){
+  // The anchor can be hidden until we switch back from History.
+  requestAnimationFrame(() => document.getElementById(anchor).scrollIntoView({block:'start'}));
+ }
 }
 document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{location.hash='history/'+b.dataset.filter;}));
 document.querySelectorAll('[data-recent]').forEach(box=>{
